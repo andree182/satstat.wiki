@@ -1,1 +1,0 @@
-SatStat – Android Location, Sensor and Radio Network Status
