@@ -25,8 +25,8 @@ NMEA IDs can be roughly divided into the following ranges:
 * 201–235: Beidou
 
 
-==GPS==
-'''NMEA ID Range: 1–32''' [source](https://gergely.imreh.net/blog/2014/05/navspark-beidou/)
+# GPS
+**NMEA ID Range: 1–32** [source](https://gergely.imreh.net/blog/2014/05/navspark-beidou/)
 
 GPS is a global GNSS, controlled by the USA and fully operational. It was the first civilian GNSS.
 
@@ -34,8 +34,8 @@ The number is equal to the PRN of the satellite. PRNs 33–37 are reserved; thei
 overlap with those used by various SBAS systems. [source](https://de.wikipedia.org/wiki/Pseudozufallsrauschen#In_Navigationssystemen_.28GPS.29)
 
 
-==SBAS==
-'''NMEA IDs: 33, 35, 37–42, 44, 46–48, 50–51, 53–54'''
+# SBAS
+**NMEA IDs: 33, 35, 37–42, 44, 46–48, 50–51, 53–54**
 
 Various local GNSS augmentation systems (SBAS – Satellite-Based Augmentation System) exist. They
 occupy NMEA IDs immediately following those of GPS, with overlaps between systems.
@@ -43,52 +43,52 @@ occupy NMEA IDs immediately following those of GPS, with overlaps between system
 NMEA ID is generally PRN minus 87.
 
 
-===EGNOS===
-'''NMEA IDs: 33, 37, 39, 44''' [source](https://en.wikipedia.org/wiki/European_Geostationary_Navigation_Overlay_Service)
+## EGNOS
+**NMEA IDs: 33, 37, 39, 44** [source](https://en.wikipedia.org/wiki/European_Geostationary_Navigation_Overlay_Service)
 
 EGNOS (European Geostationary Navigation Overlay Service) is a European GPS augmentation system.
 
 
-===WAAS===
-'''NMEA IDs: 35, 46–48, 51'''
+## WAAS
+**NMEA IDs: 35, 46–48, 51**
 
 WAAS (Wide Area Augmentation System) is an American GPS augmentation system.
 
 
-===SDCM===
-'''NMEA IDs: 38, 53–54''' [source](http://sxbluegps.com/technology/sbas-made-easy/)
+## SDCM
+**NMEA IDs: 38, 53–54** [source](http://sxbluegps.com/technology/sbas-made-easy/)
 
 SDCM (System for Differential Correction and Monitoring) is a proposed Russian GLONASS augmentation
 system.
 
 
-===GAGAN===
-''''NMEA ID Range: 40–41''' [source](http://www.navilock.de/files/11409.download)
+## GAGAN
+**'NMEA ID Range: 40–41** [source](http://www.navilock.de/files/11409.download)
 
 GAGAN (GPS-aided geo-augmented navigation) is an Indian GPS augmentation system.
 
 
-===MSAS===
-'''NMEA IDs: 42, 50''' [source](https://en.wikipedia.org/wiki/Multi-functional_Satellite_Augmentation_System)
+## MSAS
+**NMEA IDs: 42, 50** [source](https://en.wikipedia.org/wiki/Multi-functional_Satellite_Augmentation_System)
 
 MSAS (Multi-functional Satellite Augmentation System) is a Japanese GPS augmentation system.
 
 
-===OmniSTAR===
-'''NMEA IDs: None known'''
+## OmniSTAR
+**NMEA IDs: None known**
 
 OmniSTAR is a commercial, world-wide GPS augmentation system provided by Fugro. It consists of 2
 satellites.
 
 
-===SNAS===
-'''NMEA IDs: None known'''
+## SNAS
+**NMEA IDs: None known**
 
 SNAS (Satellite Navigation Augmentation System) is a GNSS augmentation system proposed by China.
 
 
-===StarFire===
-'''NMEA IDs: None known'''
+## StarFire## 
+**NMEA IDs: None known**
 
 StarFire is a commercial, world-wide GPS augmentation system provided by John Deere. It consists of
 6 satellites.
@@ -97,29 +97,29 @@ PRNs do not seem to conform to the common practice of placing them in the 120+ r
 mentions PRNs 2 and 30. The mapping of PRNs to NMEA IDs is not known.
 
 
-===Starfix DGPS System===
-'''NMEA IDs: None known'''
+## Starfix DGPS System
+**NMEA IDs: None known**
 
 Starfix is a commercial, world-wide GPS augmentation system provided by Fugro.
 
 
-===WAGE===
-'''NMEA IDs: None known'''
+## WAGE
+**NMEA IDs: None known**
 
 WAGE (Wide Area GPS Enhancement) is a US military GPS augmentation system. It is not available for
 civilian use.
 
 
-==GLONASS==
-'''NMEA ID Range: 65–88''' [source](https://gergely.imreh.net/blog/2014/05/navspark-beidou/),
+# GLONASS
+**NMEA ID Range: 65–88** [source](https://gergely.imreh.net/blog/2014/05/navspark-beidou/),
 [this source](http://www.insidegnss.com/special/elib/RS_GNSS_Receiver_Testing.pdf) mentions an upper boundary of 96
 
 Glonass is the Russian counterpart to GPS, completed in 2011. NMEA ID is slot number (1–24) plus 64.
 Where a PRN is needed, the slot number plus 37 is used. [source](https://de.wikipedia.org/wiki/Pseudozufallsrauschen#In_Navigationssystemen_.28GPS.29)
 
 
-==QZSS==
-'''NMEA ID Range: 193–195''' (expected in practice, theoretically up to 200 or 210)
+# QZSS
+**NMEA ID Range: 193–195** (expected in practice, theoretically up to 200 or 210)
 
 QZSS (Quasi-Zenith Satellite System) is a Japanese time-transfer system, to augment GPS. It full
 configuration consists of three geosynchronous satellites, with completion planned for 2013.
@@ -135,8 +135,8 @@ Satellites:
 [SV 1](http://www.gmat.unsw.edu.au/snap/publications/glennon2011a.pdf)
 
 
-==Beidou==
-'''NMEA ID Range: 201–235''' [source](https://gergely.imreh.net/blog/2014/05/navspark-beidou/), 
+# Beidou
+**NMEA ID Range: 201–235** [source](https://gergely.imreh.net/blog/2014/05/navspark-beidou/), 
 [source](https://de.wikipedia.org/wiki/Beidou_%28Satellitennavigation%29)
 
 Beidou is the Chinese counterpart to GPS, currently being deployed and operational in part. The
@@ -167,8 +167,8 @@ Satellites:
 * 230 [presumably Compass-M1, testing only](https://de.wikipedia.org/wiki/Beidou_%28Satellitennavigation%29)
 
 
-==Galileo==
-'''NMEA ID Range: Not known (possibly not yet assiged)'''
+# Galileo
+**NMEA ID Range: Not known (possibly not yet assiged)**
 
 Galileo is the proposed EU counterpart to GPS, currently being deployed and not yet operational. The
 final configuration will consist of 27 active satellites, plus 3 spares.
@@ -183,8 +183,8 @@ Satellites:
 * PRN E20 [unavailable from 2014-05-27](https://de.wikipedia.org/wiki/Galileo_%28Satellitennavigation%29#Aktuelle_Konstellation)
 
 
-==IRNSS==
-'''NMEA ID Range: Not known'''
+# IRNSS
+**NMEA ID Range: Not known**
 
 IRNSS (Indian Regional Navigation Satellite System) is an Indian regional satellite navigation
 system, currently being deployed and scheduled to be fully operational by mid-2015. Its availability
