@@ -5,3 +5,13 @@ Displays GPS position and status, sensor data and networks (cellular and WiFi) i
 <img alt="GPS view in SatStat" src="https://mvglasow.github.io/satstat/screenshots/satstat-gps.png" width="240px" />&nbsp;<img alt="Sensor view in SatStat" src="https://mvglasow.github.io/satstat/screenshots/satstat-sensors.png" width="240px" />&nbsp;<img alt="Sensor view in SatStat" src="https://mvglasow.github.io/satstat/screenshots/satstat-radio.png" width="240px" />
 <br/>
 <img alt="GPS without fix in SatStat" src="https://mvglasow.github.io/satstat/screenshots/satstat-search.png" width="240px" />&nbsp;<img alt="GPS fix in SatStat" src="https://mvglasow.github.io/satstat/screenshots/satstat-fix.png" width="240px" />
+
+
+TODO:
+
+* show sunset/sunrise times + world map with sun-covered areas
+* copy position to clipboard
+* faster sat view rendering (see gpstest)
+* save/navigate to a point
+* height compensation ( http://stackoverflow.com/questions/9249193/how-to-calculate-the-altitude-above-from-mean-sea-level/12811478#12811478 )
+* show sat numbers in the view
