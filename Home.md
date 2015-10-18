@@ -9,9 +9,9 @@ Displays GPS position and status, sensor data and networks (cellular and WiFi) i
 
 TODO:
 
-* show sunset/sunrise times + world map with sun-covered areas
 * copy position to clipboard
 * faster sat view rendering (see gpstest)
 * save/navigate to a point
 * height compensation ( http://stackoverflow.com/questions/9249193/how-to-calculate-the-altitude-above-from-mean-sea-level/12811478#12811478 )
 * show sat numbers in the view
+* satellite positions in sun map
