@@ -16,4 +16,5 @@ TODO:
   * height compensation ( http://stackoverflow.com/questions/9249193/how-to-calculate-the-altitude-above-from-mean-sea-level/12811478#12811478 )
   * show sat numbers in the view
   * satellite positions in sun map
+  * calibrate acceleromater
   * help on what the colors mean everywhere
